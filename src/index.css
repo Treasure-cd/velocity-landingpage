@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Lexend Deca", Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #000000;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+h3 {
+  font-family: 'Stack Sans Notch';
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+canvas {
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0,0,0,0.1) 50%,
+    rgba(0,0,0,0.1)
+  );
+  background-size: 100% 4px; /* Creates subtle scanlines */
+  pointer-events: none; /* Let clicks pass through to the 3D */
+  z-index: 10;
+}
+
+
+
